@@ -1,4 +1,4 @@
-# Image parser for the pinned release (v1.1.1, commit below). On every
+# Image parser for the pinned release (v1.1.2, commit below). On every
 # release bump: update ARTIFACTFLOW_COMMIT to the new tag's **commit SHA**
 # (tags are mutable references and a source tarball carries no signature, so
 # the immutable SHA is the strongest pin available for a source archive),
@@ -12,8 +12,8 @@
 #   podman build -f Dockerfile.image-parser \
 #     -t localhost/artifactflow-image-parser:pinned .
 #
-# v1.1.1 = tag commit ff4e5c5170f445cb8c5d8e5158e004ef913ee0c1
-ARG ARTIFACTFLOW_COMMIT=ff4e5c5170f445cb8c5d8e5158e004ef913ee0c1
+# v1.1.2 = tag commit 90814f38f1f6b3f29e91e2915eda8d088bdd5ab5
+ARG ARTIFACTFLOW_COMMIT=90814f38f1f6b3f29e91e2915eda8d088bdd5ab5
 
 FROM alpine:3.22 AS source
 ARG ARTIFACTFLOW_COMMIT
@@ -23,7 +23,7 @@ RUN mkdir -p /src \
 
 # Keep everything below in sync with the `image-parser` stage of the release's
 # root Dockerfile (base digest, packages, user, limits).
-FROM php:8.5.12-cli-alpine3.24@sha256:eef5baa8671b37f2909d4b2f1849ea663df6ff4fe8936f102208ce54f1e32e01
+FROM php:8.6.1-cli-alpine3.24@sha256:0c19c9d866d8e69bb4c5190bf48bea651487fba8bb0366d0b493a7e338e532f9
 
 RUN apk add --no-cache --virtual .image-parser-build-deps \
         $PHPIZE_DEPS \
