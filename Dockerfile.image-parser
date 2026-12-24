@@ -1,4 +1,4 @@
-# Image parser for the pinned release (v1.1.2, commit below). On every
+# Image parser for the pinned release (v1.1.3, commit below). On every
 # release bump: update ARTIFACTFLOW_COMMIT to the new tag's **commit SHA**
 # (tags are mutable references and a source tarball carries no signature, so
 # the immutable SHA is the strongest pin available for a source archive),
@@ -12,8 +12,8 @@
 #   podman build -f Dockerfile.image-parser \
 #     -t localhost/artifactflow-image-parser:pinned .
 #
-# v1.1.2 = tag commit 90814f38f1f6b3f29e91e2915eda8d088bdd5ab5
-ARG ARTIFACTFLOW_COMMIT=90814f38f1f6b3f29e91e2915eda8d088bdd5ab5
+# v1.1.3 = tag commit ec2bdc734bbc0f66964ce0ee2697a1d6b1c37ff2
+ARG ARTIFACTFLOW_COMMIT=ec2bdc734bbc0f66964ce0ee2697a1d6b1c37ff2
 
 FROM alpine:3.22 AS source
 ARG ARTIFACTFLOW_COMMIT
