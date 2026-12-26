@@ -12,7 +12,7 @@ orchestration for one VM. Read the main repository's OPERATIONS document
 first; this runbook covers only what this topology looks like and the exact
 provisioning steps.
 
-**Pinned release: v1.1.4** (digest in `quadlet/artifactflow-release.image`).
+**Pinned release: v1.1.5** (digest in `quadlet/artifactflow-release.image`).
 The application is never built here: every app-role unit runs the release
 image from GHCR by digest. The image parser is built from the pinned release's
 source (`Dockerfile.image-parser`). XLSX and DOCX use the published immutable
@@ -311,7 +311,7 @@ systemctl --user daemon-reload
    db_pw_sql="$(printf '%s' "$db_pw" | sed "s/'/''/g")"
    printf "CREATE ROLE artifactflow_artifact_host LOGIN PASSWORD '%s';\nGRANT CONNECT ON DATABASE artifactflow TO artifactflow_artifact_host;\n" "$db_pw_sql" |
      podman exec -i artifactflow-postgres psql -v ON_ERROR_STOP=1 --single-transaction -U artifactflow_app -d artifactflow -f -
-   grants_sql="$(curl -fsSL https://raw.githubusercontent.com/Gadsotek/artifactflow/5e301b6856428f10e04c8f9b3c93262b1366647b/docs/operations/artifact-host-database-grants.sql)"
+   grants_sql="$(curl -fsSL https://raw.githubusercontent.com/Gadsotek/artifactflow/067f8ad8151d84f885c0f0b5bf4f26b7bddbcba6/docs/operations/artifact-host-database-grants.sql)"
    [ -n "$grants_sql" ]
    printf '%s\n' "$grants_sql" |
      podman exec -i artifactflow-postgres psql -v ON_ERROR_STOP=1 --single-transaction -U artifactflow_app -d artifactflow -f -
