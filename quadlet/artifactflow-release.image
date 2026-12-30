@@ -12,9 +12,9 @@
 #     --signer-workflow Gadsotek/artifactflow/.github/workflows/release.yml \
 #     --predicate-type https://slsa.dev/provenance/v1
 #
-# Pinned release: ArtifactFlow v1.1.5
+# Pinned release: ArtifactFlow v1.1.6
 [Unit]
 Description=ArtifactFlow pinned release image
 
 [Image]
-Image=ghcr.io/gadsotek/artifactflow@sha256:ee15ff7e5d1aba03dd57e9fb8da4397c13f7ca3898395b446a155dd7f5d6287a
+Image=ghcr.io/gadsotek/artifactflow@sha256:915142327b94e347fff7cfab8b4e0661b46fa90186e575ad96a7bb40902d0efe
