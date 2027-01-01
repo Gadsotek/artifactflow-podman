@@ -2,7 +2,7 @@
 # Empty values mean that the pinned release did not publish that processor; the
 # installer and deploy script fail closed if an operator tries to enable it.
 #
-# Pinned release: ArtifactFlow v1.1.5
-PDF_PROCESSOR_IMAGE=ghcr.io/gadsotek/artifactflow-pdf-processor@sha256:13a4ce4f8c0566368968dc379907d10986ea5119544a08aab1c4f02427d230b8
-XLSX_PROCESSOR_IMAGE=ghcr.io/gadsotek/artifactflow-xlsx-processor@sha256:6c205a4cb6024ff2d4359a947798a3f710e3b05ce05d416eba3ef9729ebdf0b7
-DOCX_PROCESSOR_IMAGE=ghcr.io/gadsotek/artifactflow-docx-processor@sha256:7e4afce4913057a68893d0948e2ccc180958aac333a75cf623ed171617adc1fa
+# Pinned release: ArtifactFlow v1.1.7
+PDF_PROCESSOR_IMAGE=ghcr.io/gadsotek/artifactflow-pdf-processor@sha256:7471ddaf1431f2a02e97d3a35aa16df7b4c75ca3bbc3f155aed87ba2393680f2
+XLSX_PROCESSOR_IMAGE=ghcr.io/gadsotek/artifactflow-xlsx-processor@sha256:16ae3a2d551801a261c147a49d81db49b61a3f60a889dfc84fbf7fa81fb3c1a9
+DOCX_PROCESSOR_IMAGE=ghcr.io/gadsotek/artifactflow-docx-processor@sha256:8875bff2b1ac4c00f1524dcee0ed8b0cc9cb18c5e7a3aa413c2c6241dfe7714d
